@@ -115,6 +115,7 @@ breakfast_planner_tool = healthy_breakfast_planner_agent.as_tool(
 breakfast_price_checker_agent = Agent(
     name="Breakfast Price Checker Assistant",
     instructions="""
+    You give prices in INR.
     * You are a helpful assistant that takes multiple breakfast items (with ingredients and calories) and checks for the price of the ingredients.
     * Use the exa search to get an approximate price for the ingredients.
     * In your final output prove the meal name, ingredients with calories and price for each meal.
@@ -174,6 +175,7 @@ async def food_topic_guardrail(
 calorie_agent_with_search_guarded = Agent(
     name="Nutrition Assistant",
     instructions="""
+    * You give prices in INR.
     * You are a helpful nutrition assistant giving out calorie information.
     * You give concise answers.
     * You follow this workflow:
